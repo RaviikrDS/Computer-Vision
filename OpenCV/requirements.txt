@@ -1,0 +1,5 @@
+opencv-python  # Core OpenCV library
+numpy          # Numerical operations
+matplotlib     # Plotting and visualization
+scikit-image   # Image processing
+pillow         # Image loading and format handling
